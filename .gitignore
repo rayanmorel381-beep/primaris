@@ -1,0 +1,37 @@
+# Rust / Cargo
+/target/
+Cargo.lock
+*.rlib
+*.rmeta
+*.d
+
+# Cargo package and publish artifacts
+*.crate
+/pkg/
+/dist/
+
+# Generated documentation
+/doc/
+/target/doc/
+
+# Coverage and profiling output
+/coverage/
+*.profraw
+*.profdata
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+target/
+versions/
+*.rs.bk
